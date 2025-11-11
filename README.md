@@ -69,21 +69,8 @@ Trường Đại học Đại Nam
 Email: hamy572002@gmail.com
 
 📜 Trích dẫn (Citation)
-Nếu bạn thấy công trình này hữu ích, vui lòng trích dẫn bài báo của chúng tôi. Dưới đây là mẫu BibTeX (bạn có thể điều chỉnh booktitle và year cho phù hợp):
-
-Đoạn mã
-
-@conference{NguyenTrieu2024CNTT,
-    author    = {Nguyễn, Đạt and Triệu, Hà My},
-    title     = {Phân tích các Chỉ số Tăng trưởng Cốt lõi và Thực trạng Nhân lực Ngành Công nghệ Thông tin tại Việt Nam},
-    booktitle = {Kỷ yếu Hội thảo [TÊN HỘI THẢO] (hoặc Tên Tạp chí)},
-    year      = {2024},
-    pages     = {[số trang]},
-    publisher = {[Nhà xuất bản]},
-    address   = {Hà Nội, Việt Nam}
-}
+Nếu bạn thấy công trình này hữu ích, vui lòng trích dẫn bài báo của chúng tôi. 
 🤝 Đóng góp (Contributing)
 Chúng tôi hoan nghênh mọi ý kiến đóng góp, báo cáo lỗi (issues), hoặc đề xuất cải tiến (pull requests) để làm cho nghiên cứu này trở nên hoàn thiện hơn.
 
-📝 Giấy phép (License)
-Dự án này được cấp phép theo Giấy phép [TÊN GIẤY PHÉP] - xem tệp LICENSE.md để biết chi tiết. (Ví dụ: MIT, Apache 2.0, hoặc CC BY-SA 4.0 cho các công trình học thuật).
+
